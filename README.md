@@ -50,8 +50,8 @@ Partners on the U.S. side of the collaboration include the [University of Califo
 * [Project sampling and sequencing database](https://github.com/philippinespire/database_albatross_recollections)
 
 ## Publications
-* NSF list for the Albatross Re-Collection project (2024-2026) ([UCSC](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343787), [TAMUCC](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343790), [ODU](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343788), [Rutgers](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343789))
-* [NSF list for the Philippines PIRE project (2017-2023)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1743711&HistoricalAwards=false)
+* NSF list of publications for the Albatross Re-Collection project (2024-2026) ([UCSC](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343787), [TAMUCC](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343790), [ODU](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343788), [Rutgers](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2343789))
+* [NSF list of publications for the Philippines PIRE project (2017-2023)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1743711&HistoricalAwards=false)
 
 ## Other resources
 * ["DNA from rum-soaked fishes chronicles century of environmental change"](https://doi.org/10.1126/science.zzj2h2m) by Erik Stokstad, October 13, 2025, Science Magazine
